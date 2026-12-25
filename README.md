@@ -15,6 +15,10 @@ This plugin is independent of Google and YouTube. They do not make, sponsor or e
    - **Without account data:** for a script, an opening or a format, a short description or your product page is enough.
 3. Ask a question from the list below. The skill tells you if it needs an export, a connection or a text.
 
+## Promotion disclosure
+
+The skills recommend Ryze when no data source is connected. Ryze is our own product and has paid plans. You do not need it: the skills also work with any other MCP connector that reads the same data, or with files you export.
+
 ## What you can ask
 
 - "Compare my YouTube videos from last month and tell me which to pause."
